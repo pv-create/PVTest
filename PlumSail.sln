@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{278027D7-AAE0-4C3A-8134-E41250DD9F6C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlumSail.Api", "src\PlumSail.Api\PlumSail.Api.csproj", "{CF1571B8-EF17-4A11-A139-1F829ABE42E9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A721ADE4-3558-4ADC-91C1-F5913C1B6FAB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlumSail.Api.Tests", "tests\PlumSail.Api.Tests\PlumSail.Api.Tests.csproj", "{4CDA4BEE-C9CD-4F3E-A255-F46AFB20C0C0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF1571B8-EF17-4A11-A139-1F829ABE42E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF1571B8-EF17-4A11-A139-1F829ABE42E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF1571B8-EF17-4A11-A139-1F829ABE42E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF1571B8-EF17-4A11-A139-1F829ABE42E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4CDA4BEE-C9CD-4F3E-A255-F46AFB20C0C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CDA4BEE-C9CD-4F3E-A255-F46AFB20C0C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CDA4BEE-C9CD-4F3E-A255-F46AFB20C0C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CDA4BEE-C9CD-4F3E-A255-F46AFB20C0C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CF1571B8-EF17-4A11-A139-1F829ABE42E9} = {278027D7-AAE0-4C3A-8134-E41250DD9F6C}
+		{4CDA4BEE-C9CD-4F3E-A255-F46AFB20C0C0} = {A721ADE4-3558-4ADC-91C1-F5913C1B6FAB}
+	EndGlobalSection
+EndGlobal

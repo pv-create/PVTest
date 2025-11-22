@@ -1,0 +1,22 @@
+@PlumSail.Api_HostAddress = https://localhost:5001
+
+### List available forms
+GET {{PlumSail.Api_HostAddress}}/api/forms
+Accept: application/json
+
+### Create a submission for a form
+POST {{PlumSail.Api_HostAddress}}/api/forms/contact-us/submissions
+Content-Type: application/json
+
+{
+  "fullName": "Ada Lovelace",
+  "email": "ada@example.com",
+  "topics": [
+    "Partnership",
+    "Support"
+  ]
+}
+
+### List submissions for a form
+GET {{PlumSail.Api_HostAddress}}/api/forms/contact-us/submissions
+Accept: application/json
